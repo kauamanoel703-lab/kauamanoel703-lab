@@ -1,47 +1,21 @@
-name: Metrics
-on:
-  schedule: [{ cron: "17 4 * * *" }] # todo dia, 01:17 em Brasília
-  workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [".github/workflows/metrics.yml"]
+### Oi, eu sou o Kauã 👋
 
-permissions:
-  contents: write
+Desenvolvedor full-stack com foco em **Java, Node.js, React e PostgreSQL**.
+Estagiário de desenvolvimento na **JUCEPE** e estudante de Engenharia de Software (2º período).
 
-jobs:
-  github-metrics:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: kauamanoel703-lab
-          filename: github-metrics.svg
-          config_timezone: America/Recife
-          config_display: columns # layout em duas colunas
-          base: header, repositories
+### Projetos
 
-          # Hábitos: commits por hora, por dia e linguagens recentes
-          plugin_habits: yes
-          plugin_habits_facts: no
-          plugin_habits_charts: yes
-          plugin_habits_days: 30
+**Intranet TecnoTal**: sistema corporativo com cargos e permissões (RBAC), fluxo de aprovação e trilha de auditoria.
+Autenticação com JWT em cookie HttpOnly, bcrypt e rate limiting.
+`React 19` `Node.js` `Express` `MySQL`
 
-          # Ícones de tecnologias (vêm dos tópicos que você marcar com estrela)
-          plugin_topics: yes
-          plugin_topics_mode: icons
-          plugin_topics_sort: starred
-          plugin_topics_limit: 20
+**ML aplicado à saúde (ECG)**: processamento de sinais e treinamento de modelos no Instituto Aggeu Magalhães (Fiocruz PE). Projeto laureado pela **FACEPE**.
+`R` `Orange Data Mining`
 
-          # Calendário de contribuições em 3D
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
+### Stack
 
-          # Linguagens mais usadas
-          plugin_languages: yes
-          plugin_languages_limit: 8
+Java · JavaScript · SQL · Node.js · Express · React · PostgreSQL · MySQL · Docker · Git
 
-          # OPCIONAL: notas do PageSpeed (precisa de um site seu publicado)
-          # plugin_pagespeed: yes
-          # plugin_pagespeed_url: https://seu-site.com
+### Contato
+
+[LinkedIn](https://www.linkedin.com/in/kaua-manoel-b879552aa/) · [E-mail](mailto:kauamanoel.703@gmail.com)
