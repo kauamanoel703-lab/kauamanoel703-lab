@@ -6,6 +6,14 @@ Currently working on systems development at **JUCEPE** (Commercial Board of the 
 
 ### What I work with
 
+**Backend & Frontend**
+
+![Java, Spring Boot, Node.js, Express, TypeScript, JavaScript, React, Vite and Tailwind CSS](https://skillicons.dev/icons?i=java,spring,nodejs,express,ts,js,react,vite,tailwind)
+
+**Data, DevOps & Tools**
+
+![PostgreSQL, MySQL, Docker, Linux, Git and GitHub](https://skillicons.dev/icons?i=postgres,mysql,docker,linux,git,github)
+
 - **Backend:** Java · Spring Boot · Node.js · Express · TypeScript · REST APIs
 - **Frontend:** React · Vite · Tailwind CSS
 - **Data:** PostgreSQL · MySQL · SQL
