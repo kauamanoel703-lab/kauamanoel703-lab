@@ -1,52 +1,27 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Kau%C3%A3%20Manoel&fontColor=ffffff&fontSize=42&fontAlignY=35" width="100%" alt="Kauã Manoel">
-</p>
+# Kauã Manoel
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Java+%C2%B7+Node.js+%C2%B7+React+%C2%B7+PostgreSQL;Building+secure+web+applications" alt="Full-Stack Developer">
-</p>
+**Backend & Full-Stack Developer** — I build systems that solve real operational problems, with security, well-modeled data and code someone else can maintain.
 
-## 👋 About me
+Currently working on systems development at **JUCEPE** (Commercial Board of the State of Pernambuco, Brazil), where I restructured the customer service management application with REST APIs, PostgreSQL and Docker.
 
-I'm a **Full-Stack Developer** focused on building secure, maintainable web applications with **Java, Node.js, React and PostgreSQL**.
+### What I work with
 
-- 💼 Software Development Intern at **JUCEPE** (Board of Trade of Pernambuco)
-- 🔐 Focused on authentication, access control and application security
-- 🔭 Building **DevLog**, a platform where developers share their daily work and learning
+- **Backend:** Java · Spring Boot · Node.js · Express · TypeScript · REST APIs
+- **Frontend:** React · Vite · Tailwind CSS
+- **Data:** PostgreSQL · MySQL · SQL
+- **DevOps & Security:** Docker · Linux · Git/GitHub · JWT/OAuth2/RBAC · rate limiting · audit trails
+- **Engineering:** Clean Architecture · SOLID · System Design
+- **AI:** applied training through a merit-based FACEPE scholarship (AI applied to atrial fibrillation from ECG signals). I use AI to move faster — with one rule: whatever goes into the project, I have to understand it, test it and be able to explain it.
 
-## 🛠️ Tech Stack
+### Featured work
 
-**Back-end**<br>
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" alt="Java, Spring, Node.js, Express">
+- **TecnoTal Intranet** — corporate system with RBAC, approval workflows, reports and a full audit trail. Security by design: JWT in HttpOnly cookies, bcrypt, rate limiting, restrictive CORS.
+- **JUCEPE customer service system** — restructuring of a production internal application: organization, data layer in PostgreSQL and a standardized Docker environment.
 
-**Front-end**<br>
-<img src="https://skillicons.dev/icons?i=js,react,vite" alt="JavaScript, React, Vite">
+### How I work
 
-**Database & Tools**<br>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,github" alt="PostgreSQL, MySQL, Docker, Git, GitHub">
+Understand the problem before coding. Think through the full path, from screen to database, and what can go wrong: latency, concurrency, failures, unauthorized access. Shipping something that works is the minimum; shipping something maintainable is the standard.
 
-## 🚀 Featured Projects
+Open to connections and opportunities in backend, full-stack, DevSecOps and applied AI.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏢 TecnoTal Intranet</h3>
-      <p>Full-stack corporate system with role-based access control, approval workflows, reports and audit trail. Secured with JWT in HttpOnly cookies, bcrypt, rate limiting and Helmet.</p>
-      <code>React 19</code> <code>Node.js</code> <code>Express</code> <code>MySQL</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>❤️ ECG Machine Learning</h3>
-      <p>FACEPE-funded research at Aggeu Magalhães Institute (Fiocruz Pernambuco): ECG signal processing and model training.</p>
-      <code>R</code> <code>RStudio</code> <code>Orange Data Mining</code>
-    </td>
-  </tr>
-</table>
-
-## 📫 Let's connect
-
-<p>
-  <a href="https://www.linkedin.com/in/kaua-manoel-b879552aa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:kauamanoel.703@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer" width="100%" alt="">
+[LinkedIn](https://www.linkedin.com/in/kaua-manoel/)
